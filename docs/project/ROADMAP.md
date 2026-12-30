@@ -1,5 +1,12 @@
 # AgentMonitor iOS Roadmap
 
+## Status
+
+Archived in December 2026. No further work is scheduled here; active native
+companion development moved to the macOS menu bar app inside
+[`davisbuilds/agentmonitor`](https://github.com/davisbuilds/agentmonitor)
+(`macos/`). This document is kept for historical context.
+
 ## Current Direction
 
 AgentMonitor iOS is a native, read-only SwiftUI companion for the local
