@@ -5,6 +5,12 @@ It reads the server's monitoring, session, analytics, and search data on iPhone,
 iPad, and Mac. The server owns the data; SwiftData is a local read cache. The app
 does not write to the server database or provide a control plane.
 
+> **Archived (2026-12).** AgentMonitor iOS is no longer maintained, and the
+> repository is read-only. Active native companion work moved to the macOS menu
+> bar app in [`davisbuilds/agentmonitor`](https://github.com/davisbuilds/agentmonitor)
+> (`macos/`). The code remains here for reference, but it no longer tracks
+> current AgentMonitor API changes.
+
 Run the AgentMonitor server first. The client defaults to
 `http://127.0.0.1:3141`; configure a reachable server address in Settings when
 the client runs on another device. The targets need iOS 18 or macOS 15. Generate
